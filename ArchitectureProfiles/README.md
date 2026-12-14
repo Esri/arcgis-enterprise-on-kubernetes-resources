@@ -19,7 +19,7 @@ This file contains information about containers created by ArcGIS Enterprise on 
 
 - Deployment: The name of the deployment object that controls the container's pod
 - fluent-bit container: A binary value indicating whether the pod contains a fluent-bit container. 
-- Default state: Whether the deployment object is started, stopped, or not included when ArcGIS Enterprise on Kubernetes is initially deployed. Also indicates whether the deployment object is only started in specific availability profiles. Stopped deployments are started when the service is started in Enterprise Manager. Deployments that are not included by default are started when you enable the corresponding functionality, such as by [registering a backup store](https://doc.esri.com/en/arcgis-enterprise-k8s/latest/administer/register-a-backup-store.html) or [enabling additional capabilities](https://doc.esri.com/en/arcgis-enterprise-k8s/latest/introduction/premium-capabilities.html).
+- Default state: Whether the deployment object is started, stopped, or not included when ArcGIS Enterprise on Kubernetes is initially deployed. Also indicates whether the deployment object is only started in specific availability profiles. Stopped deployments are started when the service is started in Enterprise Manager. For deployment objects that are not included by default, the field also indicates what is required to create the deployment.
 - For each availability profile, the number of replicas for that container's pod
 - Container: The name of the container
 - For each performance profile, the container's default CPU request, CPU limit, Memory request, and Memory limit
