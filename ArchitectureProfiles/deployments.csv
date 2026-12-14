@@ -57,8 +57,8 @@ system-scenecachingtools-gpserver,TRUE,Stopped,1,1,1,main-container,1,2.5,1.5Gi,
 system-scenecachingtools-gpsyncserver,TRUE,Stopped,1,1,1,main-container,1,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi,2.5,2.5,4Gi,4Gi
 system-spatialanalysistools-gpserver,TRUE,Started,1,1,1,main-container,1,2.5,2Gi,3Gi,1.5,2.5,2Gi,3Gi,2.5,2.5,3Gi,3Gi
 system-spatialanalysistools-gpsyncserver,TRUE,Started,1,1,1,main-container,1,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi,2.5,2.5,4Gi,4Gi
-system-synctools-gpserver,TRUE,Started,1,1,1,main-container,1,2.5,2Gi,3Gi,1.5,2.5,2Gi,3Gi,1.5,2.5,2Gi,3Gi
-system-synctools-gpsyncserver,TRUE,Started,1,1,1,main-container,1,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi
+system-synctools-gpserver,TRUE,Started,1,1,1,main-container,1,2.5,2Gi,3Gi,1.5,2.5,2Gi,3Gi,2.5,2.5,3Gi,3Gi
+system-synctools-gpsyncserver,TRUE,Started,1,1,1,main-container,1,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi,2.5,2.5,4Gi,4Gi
 system-topographicproductionsystemtools-gpserver,TRUE,Stopped,1,1,1,main-container,1,2.5,1.5Gi,3Gi,1.5,2.5,2Gi,3Gi,2.5,2.5,3Gi,3Gi
 system-topographicproductionsystemtools-gpsyncserver,TRUE,Stopped,1,1,1,main-container,1,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi,2.5,2.5,4Gi,4Gi
 system-validationtools-gpserver,TRUE,Stopped,1,1,1,main-container,1,2.5,1.5Gi,3Gi,1.5,2.5,2Gi,3Gi,2.5,2.5,3Gi,3Gi
