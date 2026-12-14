@@ -11,7 +11,7 @@ Most pods also include a fluent-bit container for logging. Each fluent-bit conta
 - Memory request: 0.032 GiB
 - Memory limit: 0.15 GiB
 
-Two files include details for how each pod's containers are affected by the choice of architecture profile
+Two files include details for how each pod's containers are affected by the choice of architecture profile in ArcGIS Enterprise 12.2 on Kubernetes.
 
 ## deployments.csv
 
