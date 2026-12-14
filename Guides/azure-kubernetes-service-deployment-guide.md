@@ -41,7 +41,7 @@ Prepare the client workstation
 ### 1. Install kubectl
 &emsp;a. Download kubectl
 ```shell
-curl -LO https://dl.k8s.io/release/v1.29.9/bin/linux/amd64/kubectl
+curl -LO https://dl.k8s.io/release/v1.36.8/bin/linux/amd64/kubectl
 ```
 
 &emsp;b. Add executable permissions and move to location on path
@@ -266,7 +266,7 @@ CONTAINER_IMAGE_PULL_SECRET_NAME="${ARCGIS_SITENAME}-container-registry"
 #
 # The default version tag for pulling images.
 #
-VERSION_TAG="${VERSION_TAG:-11.1.0.3923}"
+VERSION_TAG="${VERSION_TAG:-12.2.0.8994}"
 
 # ------------------------------------
 # FULLY QUALIFIED DOMAIN NAME
