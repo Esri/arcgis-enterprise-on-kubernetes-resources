@@ -1,0 +1,77 @@
+Deployment,fluent-bit container,Default state,Development availability replicas,Standard availability replicas,Enhanced availability replicas,Container,Standard performance cpuRequest,Standard performance cpuLimit,Standard performance memoryRequest,Standard performance memoryLimit,Enhanced performance cpuRequest,Enhanced performance cpuLimit,Enhanced performance memoryRequest,Enhanced performance memoryLimit,Optimized performance cpuRequest,Optimized performance cpuLimit,Optimized performance memoryRequest,Optimized performance memoryLimit
+backup-store,TRUE,Not included,0,0,0,main-container,0.5,4,8Gi,8Gi,0.5,4,8Gi,8Gi,0.5,4,8Gi,8Gi
+cachestore,TRUE,Started,1,1,1,main-container,0.5,1,3Gi,3Gi,0.75,1,3Gi,3Gi,1,1,3Gi,3Gi
+enterprise-apps,FALSE,Started,1,1,2,main-container,0.05,0.5,128Mi,128Mi,0.1,0.5,128Mi,128Mi,0.1,0.5,128Mi,128Mi
+enterprise-help,FALSE,Started,1,1,1,main-container,0.2,0.5,32Mi,32Mi,0.2,0.5,32Mi,32Mi,0.2,0.5,32Mi,32Mi
+enterprise-manager,FALSE,Started,1,1,1,main-container,0.05,0.5,192Mi,192Mi,0.1,0.5,192Mi,192Mi,0.1,0.5,192Mi,192Mi
+enterprise-portal,FALSE,Started,1,1,2,main-container,0.25,1,128Mi,256Mi,0.25,1,128Mi,256Mi,0.25,1,128Mi,256Mi
+enterprise-web-style-app,FALSE,Started,1,1,1,main-container,0.05,0.5,128Mi,256Mi,0.1,0.5,128Mi,256Mi,0.1,0.5,128Mi,256Mi
+featureserver-webhook-processor,TRUE,Started,1,1,1,main-container,0.25,0.5,500Mi,1Gi,0.25,0.5,500Mi,1Gi,0.25,0.5,500Mi,1Gi
+gpserver-webhook-processor,TRUE,Started,1,1,1,main-container,0.25,0.5,500Mi,1Gi,0.25,0.5,500Mi,1Gi,0.25,0.5,500Mi,1Gi
+ingress-controller,FALSE,Started,1,2,3,main-container,2,2,500Mi,500Mi,2,2,500Mi,500Mi,2,2,500Mi,500Mi
+javascript-api,FALSE,Started,1,1,2,main-container,0.3,0.5,32Mi,32Mi,0.3,0.5,32Mi,32Mi,0.3,0.5,32Mi,32Mi
+job-manager,TRUE,Started,1,1,1,main-container,0.25,0.5,500Mi,1Gi,0.25,0.5,500Mi,1Gi,0.25,0.5,500Mi,1Gi
+mcp-server,TRUE,Stopped,1,1,1,main-container,0.5,0.5,500Mi,500Mi,0.5,0.5,500Mi,500Mi,0.5,0.5,500Mi,500Mi
+notebook-automation-manager,TRUE,Started,1,1,2,main-container,0.5,1,1Gi,2Gi,0.5,1,1Gi,2Gi,0.5,1,1Gi,2Gi
+object-store,TRUE,Started - Development and Standard Availability only,1,3,0,main-container,2,4,8Gi,8Gi,3,4,8Gi,8Gi,3,4,8Gi,8Gi
+object-store-data,TRUE,Started - Enhanced Availability only,0,0,5,main-container,2,4,8Gi,8Gi,3,4,8Gi,8Gi,3,4,8Gi,8Gi
+object-store-metadata,TRUE,Started - Enhanced Availability only,0,0,3,main-container,3,4,8Gi,8Gi,3,4,8Gi,8Gi,3,4,8Gi,8Gi
+observability-manager,TRUE,Started,1,1,1,main-container,0.5,1,1Gi,2Gi,0.5,1,1Gi,2Gi,0.5,1,1Gi,2Gi
+private-ingress-controller,FALSE,Started,2,2,3,main-container,2,2,500Mi,500Mi,2,2,500Mi,500Mi,2,2,500Mi,500Mi
+queuestore,TRUE,Started,1,2,2,main-container,0.125,4,1Gi,4Gi,0.125,4,1Gi,4Gi,0.125,4,1Gi,4Gi
+relational-store-primary,TRUE,Started,1,1,1,main-container,2,4,8Gi,8Gi,3,4,8Gi,8Gi,3,4,8Gi,8Gi
+relational-store-standby,TRUE,Started,1,1,1,main-container,2,4,8Gi,8Gi,3,4,8Gi,8Gi,3,4,8Gi,8Gi
+rest-administrator-api,TRUE,Started,1,2,2,main-container,2,2,2Gi,2Gi,2,2,2Gi,2Gi,2,2,2Gi,2Gi
+rest-metrics-api,TRUE,Started,1,1,1,main-container,0.25,0.25,500Mi,500Mi,0.25,0.25,500Mi,500Mi,0.25,0.25,500Mi,500Mi
+rest-metrics-api,TRUE,Started,1,1,1,pre-requisite,0.125,0.5,64Mi,256Mi,0.125,0.5,64Mi,256Mi,0.125,0.5,64Mi,256Mi
+rest-metrics-api,TRUE,Started,1,1,1,web-proxy,0.125,0.5,128Mi,256Mi,0.125,0.5,128Mi,256Mi,0.125,0.5,128Mi,256Mi
+rest-portal-api,TRUE,Started,1,2,2,main-container,0.5,1,1Gi,3Gi,0.5,1,1Gi,3Gi,0.5,1,1Gi,3Gi
+rest-portal-api,TRUE,Started,1,2,2,pre-check,0.125,0.5,64Mi,256Mi,0.125,0.5,64Mi,256Mi,0.125,0.5,64Mi,256Mi
+rest-services-api,TRUE,Started,1,2,2,main-container,0.125,1,500Mi,4Gi,0.125,1,500Mi,4Gi,0.125,1,500Mi,4Gi
+sampleworldcities-mapserver,TRUE,Started,1,1,1,main-container,0.125,2,500Mi,2Gi,0.125,2,500Mi,2Gi,0.125,2,500Mi,2Gi
+service-lifecycle-manager,TRUE,Started,1,1,1,main-container,0.5,0.5,1.2Gi,1.2Gi,0.5,0.5,1.2Gi,1.2Gi,0.5,0.5,1.2Gi,1.2Gi
+shared-featureserver,TRUE,Started,1,2,2,main-container,2,2,2Gi,4Gi,2,2,2Gi,4Gi,2,2,2Gi,4Gi
+shared-imageserver,TRUE,Started,1,2,2,main-container,1,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi,2.5,2.5,4Gi,4Gi
+shared-mapserver,TRUE,Started,1,2,2,main-container,1,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi,2.5,2.5,4Gi,4Gi
+shared-tileserver,TRUE,Not included,1,2,2,main-container,0.125,2,500Mi,2Gi,1,1,2Gi,2Gi,1,1,2Gi,2Gi
+spatiotemporal-index-store,TRUE,Started - Development and Standard Availability only,1,3,0,main-container,2,4,8Gi,8Gi,2,4,8Gi,8Gi,2,4,8Gi,8Gi
+spatiotemporal-index-store-coordinator,TRUE,Started - Enhanced Availability only,0,0,3,main-container,1,2,4Gi,4Gi,1.5,2,4Gi,4Gi,1.5,2,4Gi,4Gi
+spatiotemporal-index-store-data,TRUE,Started - Enhanced Availability only,0,0,2,main-container,2,4,8Gi,8Gi,3,4,8Gi,8Gi,3,4,8Gi,8Gi
+system-cachingcontrollers-gpserver,TRUE,Started,1,1,1,main-container,1,2.5,2Gi,3Gi,1.5,2.5,2Gi,3Gi,1.5,2.5,2Gi,3Gi
+system-cachingcontrollers-gpsyncserver,TRUE,Started,1,1,1,main-container,1,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi
+system-cachingtools-gpserver,TRUE,Started,1,1,1,main-container,1,2.5,2Gi,3Gi,1.5,2.5,2Gi,3Gi,1.5,2.5,2Gi,3Gi
+system-cachingtools-gpsyncserver,TRUE,Started,1,1,1,main-container,1,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi
+system-featureservicetools-gpserver,TRUE,Started,1,1,1,main-container,1,2.5,2Gi,3Gi,1.5,2.5,2Gi,3Gi,1.5,2.5,2Gi,3Gi
+system-featureservicetools-gpsyncserver,TRUE,Started,1,1,1,main-container,1,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi
+system-publishingtools-gpserver,TRUE,Started,1,1,2,main-container,1,2.5,2Gi,3Gi,1.5,2.5,2Gi,3Gi,1.5,2.5,2Gi,3Gi
+system-publishingtools-gpsyncserver,TRUE,Started,3,3,4,main-container,1,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi
+system-rasteranalysistools-gpserver,TRUE,Not included,1,2,2,main-container,1,2.5,1.5Gi,3Gi,1.5,2.5,2Gi,3Gi,1.5,2.5,2Gi,3Gi
+system-rasteranalysistools-gpsyncserver,TRUE,Not included,1,2,2,main-container,1,2.5,2Gi,6Gi,1.5,2.5,4Gi,6Gi,1.5,2.5,4Gi,6Gi
+system-rasterprocessing-dpserver,TRUE,Not included,1,1,1,main-container,1,2.5,4Gi,8Gi,1.5,2.5,6Gi,8Gi,1.5,2.5,6Gi,8Gi
+system-rasterprocessinggpu-dpserver,TRUE,Not included,1,1,1,main-container,1,2.5,4Gi,8Gi,1.5,2.5,6Gi,8Gi,1.5,2.5,6Gi,8Gi
+system-rasterrendering-imageserver,TRUE,Not included,1,1,1,main-container,1,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi
+system-reportingtools-gpserver,TRUE,Started,1,1,1,main-container,0.125,1,1.5Gi,3Gi,0.125,1,1.5Gi,3Gi,0.125,1,1.5Gi,3Gi
+system-scenecachingcontrollers-gpserver,TRUE,Stopped,1,1,1,main-container,1,2.5,1.5Gi,3Gi,1.5,2.5,2Gi,3Gi,1.5,2.5,2Gi,3Gi
+system-scenecachingcontrollers-gpsyncserver,TRUE,Stopped,1,1,1,main-container,1,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi
+system-scenecachingtools-gpserver,TRUE,Stopped,1,1,1,main-container,1,2.5,1.5Gi,3Gi,1.5,2.5,2Gi,3Gi,1.5,2.5,2Gi,3Gi
+system-scenecachingtools-gpsyncserver,TRUE,Stopped,1,1,1,main-container,1,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi
+system-spatialanalysistools-gpserver,TRUE,Started,1,1,1,main-container,1,2.5,2Gi,3Gi,1.5,2.5,2Gi,3Gi,1.5,2.5,2Gi,3Gi
+system-spatialanalysistools-gpsyncserver,TRUE,Started,1,1,1,main-container,1,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi
+system-synctools-gpserver,TRUE,Started,1,1,1,main-container,1,2.5,2Gi,3Gi,1.5,2.5,2Gi,3Gi,1.5,2.5,2Gi,3Gi
+system-synctools-gpsyncserver,TRUE,Started,1,1,1,main-container,1,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi
+system-topographicproductionsystemtools-gpserver,TRUE,Stopped,1,1,1,main-container,1,2.5,1.5Gi,3Gi,1.5,2.5,2Gi,3Gi,1.5,2.5,2Gi,3Gi
+system-topographicproductionsystemtools-gpsyncserver,TRUE,Stopped,1,1,1,main-container,1,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi
+system-validationtools-gpserver,TRUE,Stopped,1,1,1,main-container,1,2.5,1.5Gi,3Gi,1.5,2.5,2Gi,3Gi,1.5,2.5,2Gi,3Gi
+system-validationtools-gpsyncserver,TRUE,Stopped,1,1,1,main-container,1,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi
+system-versionmanagementtools-gpserver,TRUE,Stopped,1,1,1,main-container,1,2.5,1.5Gi,3Gi,1.5,2.5,2Gi,3Gi,1.5,2.5,2Gi,3Gi
+system-versionmanagementtools-gpsyncserver,TRUE,Stopped,1,1,1,main-container,1,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi
+utilities-geocodingtools-gpserver,TRUE,Started,1,1,1,main-container,1,2.5,1.5Gi,3Gi,1.5,2.5,1.5Gi,3Gi,1.5,2.5,1.5Gi,3Gi
+utilities-geocodingtools-gpsyncserver,TRUE,Started,1,1,1,main-container,1,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi
+utilities-geometry-geometryserver,TRUE,Started,1,1,1,main-container,1,2.5,1.5Gi,2Gi,1.5,2.5,1.5Gi,2Gi,1.5,2.5,1.5Gi,2Gi
+utilities-offlinepackaging-gpserver,TRUE,Started,1,1,1,main-container,1,2.5,1.5Gi,3Gi,1.5,2.5,1.5Gi,3Gi,1.5,2.5,1.5Gi,3Gi
+utilities-offlinepackaging-gpsyncserver,TRUE,Started,1,1,1,main-container,1,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi
+utilities-printingtools-gpserver,TRUE,Started,1,1,1,main-container,1,2.5,3Gi,5Gi,1.5,2.5,3Gi,5Gi,1.5,2.5,3Gi,5Gi
+utilities-rasterutilities-gpserver,TRUE,Not included,1,1,1,main-container,1,2.5,1.5Gi,3Gi,1.5,2.5,1.5Gi,3Gi,1.5,2.5,1.5Gi,3Gi
+utilities-rasterutilities-gpsyncserver,TRUE,Not included,1,1,1,main-container,1,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi
+utilities-symbols-symbolserver,TRUE,Started,1,1,1,main-container,1,2.5,1.5Gi,2Gi,1.5,2.5,1.5Gi,2Gi,1.5,2.5,1.5Gi,2Gi
+workflow-manager,TRUE,Not included,1,1,2,main-container,0.5,1,1Gi,4Gi,0.5,1,1Gi,4Gi,0.5,1,1Gi,4Gi

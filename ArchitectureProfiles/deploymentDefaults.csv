@@ -1,0 +1,25 @@
+Type,Provider,Mode,Container,Standard performance cpuRequest,Standard performance cpuLimit,Standard performance memoryRequest,Standard performance memoryLimit,Enhanced performance cpuRequest,Enhanced performance cpuLimit,Enhanced performance memoryRequest,Enhanced performance memoryLimit,Optimized performance cpuRequest,Optimized performance cpuLimit,Optimized performance memoryRequest,Optimized performance memoryLimit
+DPServer,ArcObjects11,Dedicated,main-container,0.125,2,1.5Gi,4Gi,0.5,2,500Mi,2Gi,0.5,2,500Mi,2Gi
+FeatureServer,CUSTOMDATA,Dedicated,main-container,0.125,2,500Mi,2Gi,0.5,2,500Mi,2Gi,0.5,2,500Mi,2Gi
+FeatureServer,SDS,Shared,main-container,2,2,2Gi,4Gi,2,2,2Gi,4Gi,2,2,2Gi,4Gi
+GeocodeServer,ArcObjects11,Dedicated,main-container,1,2.5,3Gi,3Gi,1.5,2.5,3Gi,3Gi,1.5,2.5,3Gi,3Gi
+GeocodeServer,NativeServer,Dedicated,main-container,1,2.5,3Gi,3Gi,1.5,2.5,3Gi,3Gi,1.5,2.5,3Gi,3Gi
+GeocodeServer,NativeServer,Dedicated,service-container,1.5,2.5,3Gi,3Gi,2.5,2.5,3Gi,3Gi,2.5,2.5,3Gi,3Gi
+GeometryServer,ArcObjects11,Dedicated,main-container,0.125,1,500Mi,2Gi,1,1,2Gi,2Gi,1,1,2Gi,2Gi
+GPServer,ArcObjects11,Dedicated,main-container,1,2.5,3Gi,3Gi,1.5,2.5,3Gi,3Gi,1.5,2.5,3Gi,3Gi
+GPServer,ModelServer,Dedicated,main-container,0.125,2,500Mi,4Gi,0.125,2,500Mi,4Gi,0.125,2,500Mi,4Gi
+GPServer,ModelServer,Dedicated,service-container,1,2.5,4Gi,6Gi,1.5,2.5,4Gi,6Gi,1.5,2.5,4Gi,6Gi
+GPServer,NativeServerGeocode,Dedicated,main-container,0.125,2,1.5Gi,4Gi,1.5,2.5,3Gi,3Gi,1.5,2.5,3Gi,3Gi
+GPServer,NativeServerGeocode,Dedicated,service-container,1.5,2.5,3Gi,3Gi,2.5,2.5,3Gi,3Gi,2.5,2.5,3Gi,3Gi
+GPSyncServer,ArcObjects11,Dedicated,main-container,1,2.5,3Gi,3Gi,1.5,2.5,3Gi,3Gi,1.5,2.5,3Gi,3Gi
+ImageServer,ArcObjects11,Dedicated,main-container,1,2.5,3Gi,3Gi,1.5,2.5,3Gi,3Gi,1.5,2.5,3Gi,3Gi
+ImageServer,ArcObjectsRasterRendering,Shared,main-container,1,2.5,3Gi,3Gi,1.5,2.5,3Gi,3Gi,1.5,2.5,3Gi,3Gi
+MapServer,ArcObjects11,Dedicated,main-container,1,2.5,3Gi,3Gi,1.5,2.5,3Gi,3Gi,1.5,2.5,3Gi,3Gi
+MapServer,DMaps,Shared,main-container,1,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi
+NotebookServer,NotebookServer122,Advanced,main-container,0.5,1,1Gi,4Gi,0.5,1,1Gi,4Gi,0.5,1,1Gi,4Gi
+NotebookServer,NotebookServer122,Advanced,notebook-container,1,2,3Gi,6Gi,1,2,3Gi,6Gi,1,2,3Gi,6Gi
+NotebookServer,NotebookServer122,Standard,main-container,0.5,1,1Gi,4Gi,0.5,1,1Gi,4Gi,0.5,1,1Gi,4Gi
+NotebookServer,NotebookServer122,Standard,notebook-container,1,1,2Gi,4Gi,1,1,2Gi,4Gi,1,1,2Gi,4Gi
+SymbolServer,ArcObjects11,Dedicated,main-container,0.125,2,500Mi,2Gi,1,1,2Gi,2Gi,1,1,2Gi,2Gi
+TileServer,Tiles,Shared,main-container,0.125,2,500Mi,2Gi,1,1,2Gi,2Gi,1,1,2Gi,2Gi
+WebhookProcessor,Undefined,Undefined,main-container,0.25,0.5,500Mi,1Gi,0.25,0.5,500Mi,1Gi,0.25,0.5,500Mi,1Gi
