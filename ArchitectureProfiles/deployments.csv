@@ -33,7 +33,7 @@ service-lifecycle-manager,TRUE,Started,1,1,1,main-container,0.5,0.5,1.2Gi,1.2Gi,
 shared-featureserver,TRUE,Started,1,2,2,main-container,2,2,2Gi,4Gi,2,2,2Gi,4Gi,2,2,2Gi,4Gi
 shared-imageserver,TRUE,Started,1,2,2,main-container,1,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi,2.5,2.5,4Gi,4Gi
 shared-mapserver,TRUE,Started,1,2,2,main-container,1,2.5,3Gi,4Gi,1.5,2.5,3Gi,4Gi,2.5,2.5,4Gi,4Gi
-shared-tileserver,TRUE,Not included - requires publishing a tile, scene, or 3D tile layer,1,2,2,main-container,0.125,2,500Mi,2Gi,1,1,2Gi,2Gi,1,1,2Gi,2Gi
+shared-tileserver,TRUE,"Not included - requires publishing a tile, scene, or 3D tile layer",1,2,2,main-container,0.125,2,500Mi,2Gi,1,1,2Gi,2Gi,1,1,2Gi,2Gi
 spatiotemporal-index-store,TRUE,Started - Development and Standard Availability only,1,3,0,main-container,2,4,8Gi,8Gi,2,4,8Gi,8Gi,2,4,8Gi,8Gi
 spatiotemporal-index-store-coordinator,TRUE,Started - Enhanced Availability only,0,0,3,main-container,1,2,4Gi,4Gi,1.5,2,4Gi,4Gi,2,2,4Gi,4Gi
 spatiotemporal-index-store-data,TRUE,Started - Enhanced Availability only,0,0,2,main-container,2,4,8Gi,8Gi,3,4,8Gi,8Gi,4,4,8Gi,8Gi
