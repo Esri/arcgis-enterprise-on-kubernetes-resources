@@ -30,7 +30,7 @@ Introduction
 ---
 The following will provide guidance on setting up a client workstation, provisioning and connecting to a GKE cluster, and deploying ArcGIS Enterprise on Kubernetes.
  
-The cluster’s Kubernetes version will be 1.30.x (the latest supported 1.30 release) and consist of 6 nodes to support the enhanced availability architecture profile with additional capacity for publishing dedicated services. A load balancer will handle ingress from the internet to the bundled ingress controller. Google's Cloud DNS service is the DNS provider used as an example in this guide, but any provider can instead be manually configured when you create the DNS record.
+The cluster’s Kubernetes version will be 1.36.x (the latest supported 1.36 release) and consist of 6 nodes to support the enhanced availability architecture profile with additional capacity for publishing dedicated services. A load balancer will handle ingress from the internet to the bundled ingress controller. Google's Cloud DNS service is the DNS provider used as an example in this guide, but any provider can instead be manually configured when you create the DNS record.
  
 The commands provided in this guide may need to be modified to meet your organizational needs. Placeholders, denoted as <variable\>, must be replaced with the relevant deployment information prior to running the command.
 
@@ -40,7 +40,7 @@ Prepare the client workstation
 ### 1. Install kubectl
 &emsp;a. Download kubectl
 ```shell
-curl -LO https://dl.k8s.io/release/v1.30.9/bin/linux/amd64/kubectl
+curl -LO https://dl.k8s.io/release/v1.36.8/bin/linux/amd64/kubectl
 ```
 
 &emsp;b. Add executable permissions and move to location on path
@@ -83,7 +83,7 @@ Create a Google Kubernetes engine cluster
 ```shell
 CLUSTER_NAME=<clusterName>
 REGION=<region>
-gcloud container clusters create $CLUSTER_NAME --cluster-version=1.30 --location=$REGION --node-locations=$REGION-a --num-nodes=6 --machine-type=e2-standard-8
+gcloud container clusters create $CLUSTER_NAME --cluster-version=1.36 --location=$REGION --node-locations=$REGION-a --num-nodes=6 --machine-type=e2-standard-8
 ```
 
 &emsp;&emsp;Reference: https://cloud.google.com/sdk/gcloud/reference/container/clusters/create
@@ -245,7 +245,7 @@ CONTAINER_IMAGE_PULL_SECRET_NAME="${ARCGIS_SITENAME}-container-registry"
 #
 # The default version tag for pulling images.
 #
-VERSION_TAG="${VERSION_TAG:-11.4.0.6285}"
+VERSION_TAG="${VERSION_TAG:-12.2.0.8994}"
 
 # ------------------------------------
 # FULLY QUALIFIED DOMAIN NAME
